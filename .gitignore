@@ -1,0 +1,5 @@
+.terraform
+*.hcl
+*.tfstate
+*tfstate.*
+!backend.example.hcl
